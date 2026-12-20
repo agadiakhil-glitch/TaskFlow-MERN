@@ -67,13 +67,16 @@ Frontend URL: `http://localhost:5173`
 - `frontend/` - React user interface
 - `screenshots/` - Application screenshots
 - `README.md` - Project documentation
-## Screenshots
+📸 Project Screenshots
 
-### 1. Home Page
-![TaskFlow Home Page](https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/home.png)
+1. Home Page
 
-### 2. Tasks Dashboard
-![TaskFlow Tasks Dashboard](https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/tasks.png)
+"TaskFlow Home Page" (https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/home.png)
 
-### 3. Completed Tasks
-![TaskFlow Completed Tasks](https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/completed.png) 
+2. Tasks Dashboard
+
+"TaskFlow Tasks Dashboard" (https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/tasks.png)
+
+3. Completed Tasks
+
+"TaskFlow Completed Tasks" (https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/completed.png)
