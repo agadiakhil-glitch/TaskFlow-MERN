@@ -69,11 +69,11 @@ Frontend URL: `http://localhost:5173`
 - `README.md` - Project documentation
 ## Screenshots
 
-### Home Page
-<img src="./screenshots/home.png" alt="TaskFlow Home Page" width="700">
+### 1. Home Page
+![TaskFlow Home Page](https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/home.png)
 
-### Tasks Dashboard
-<img src="./screenshots/tasks.png" alt="TaskFlow Tasks Dashboard" width="700">
+### 2. Tasks Dashboard
+![TaskFlow Tasks Dashboard](https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/tasks.png)
 
-### Completed Tasks
-<img src="./screenshots/completed.png" alt="TaskFlow Completed Tasks" width="700">
+### 3. Completed Tasks
+![TaskFlow Completed Tasks](https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/completed.png) 
