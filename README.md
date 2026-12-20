@@ -70,11 +70,11 @@ Open the URL Vite prints (normally `http://localhost:5173`).
 
 ## Screenshots
 
-### Home Page
-![TaskFlow Home Page](c:\Users\AKHIL\OneDrive\Pictures\Screenshots\Screenshot 2026-12-20 105822.png)
+### 1. Home Page
+![TaskFlow Home Page](screenshots/home.png)
 
-### Tasks Dashboard
-![TaskFlow Tasks](c:\Users\AKHIL\OneDrive\Pictures\Screenshots\Screenshot 2026-12-20 105929.png)
+### 2. Tasks Dashboard
+![TaskFlow Tasks Dashboard](screenshots/tasks.png)
 
-### Completed Tasks
-![Completed Tasks](c:\Users\AKHIL\OneDrive\Pictures\Screenshots\Screenshot 2026-12-20 105947.png)
+### 3. Completed Tasks
+![TaskFlow Completed Tasks](screenshots/completed.png)
