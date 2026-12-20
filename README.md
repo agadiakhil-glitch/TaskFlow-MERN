@@ -3,55 +3,10 @@
 A beginner-friendly MERN task manager with a React + Vite frontend, Express API, and MongoDB.
 
 ## Requirements
-- Node.js 20.19+ or 22.12+ recommended
+- Node.js 20.19+ or 22.12+
 - MongoDB Atlas account (or local MongoDB)
 - VS Code
 
-## 1. Configure MongoDB
-1. Open `backend/.env.example`.
-2. Copy it to a new file named `backend/.env`.
-3. Put your MongoDB connection string after `MONGO_URI=`.
-4. Replace `<username>` and `<password>` with your MongoDB database user credentials.
-5. Make sure the Atlas Network Access list permits your current IP address.
-
-Example:
-`MONGO_URI=mongodb+srv://myuser:mypassword@cluster0.example.mongodb.net/taskflow?retryWrites=true&w=majority`
-
-Do not upload or share `backend/.env`.
-
-## 2. Start the backend
-Open a VS Code terminal:
-```powershell
-cd backend
-npm install
-npm run dev
-```
-Expected:
-- `MongoDB connected successfully`
-- `TaskFlow API running at http://localhost:5000`
-
-Check `http://localhost:5000/api/health`.
-
-## 3. Start the frontend
-Open a SECOND VS Code terminal at the project root:
-```powershell
-cd frontend
-npm install
-npm run dev
-```
-Open the URL Vite prints (normally `http://localhost:5173`).
-
-## API
-- `GET /api/health` - API status
-- `GET /api/tasks` - list tasks
-- `POST /api/tasks` - create task (`title`, optional `description`)
-- `PATCH /api/tasks/:id` - update task (`title`, `description`, `completed`)
-- `DELETE /api/tasks/:id` - delete task
-
-## Troubleshooting
-- If the backend says MongoDB connection failed, check `backend/.env`, Atlas database user/password, and Network Access.
-- If port 5000 is busy, change `PORT` in `backend/.env`.
-- Keep both terminals running: one for backend and one for frontend.
 ## Features
 - Create new tasks
 - View all tasks
@@ -62,19 +17,63 @@ Open the URL Vite prints (normally `http://localhost:5173`).
 - Store data in MongoDB Atlas
 - Data persists after page refresh
 
-## Project Structure
-- backend/ - Express API and MongoDB models
-- frontend/ - React user interface
-- README.md - Project documentation
-- README.md - Project documentation
+## Technologies Used
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+- Vite
 
+## Configure MongoDB
+1. Open `backend/.env.example`.
+2. Copy it to `backend/.env`.
+3. Add your MongoDB connection string after `MONGO_URI=`.
+4. Replace the username and password with your database credentials.
+5. Allow your current IP in MongoDB Atlas Network Access.
+
+**Never upload your `backend/.env` file.**
+
+## Run Backend
+
+```powershell
+cd backend
+npm install
+npm run dev
+```
+
+Backend URL: `http://localhost:5000`
+
+## Run Frontend
+
+Open a second terminal:
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend URL: `http://localhost:5173`
+
+## API Endpoints
+- `GET /api/health` - API status
+- `GET /api/tasks` - Get all tasks
+- `POST /api/tasks` - Create a task
+- `PATCH /api/tasks/:id` - Update a task
+- `DELETE /api/tasks/:id` - Delete a task
+
+## Project Structure
+- `backend/` - Express API and MongoDB models
+- `frontend/` - React user interface
+- `screenshots/` - Application screenshots
+- `README.md` - Project documentation
 ## Screenshots
 
-### 1. Home Page
-![TaskFlow Home Page](screenshots/home.png)
+### Home Page
+<img src="./screenshots/home.png" alt="TaskFlow Home Page" width="700">
 
-### 2. Tasks Dashboard
-![TaskFlow Tasks Dashboard](screenshots/tasks.png)
+### Tasks Dashboard
+<img src="./screenshots/tasks.png" alt="TaskFlow Tasks Dashboard" width="700">
 
-### 3. Completed Tasks
-![TaskFlow Completed Tasks](screenshots/completed.png)
+### Completed Tasks
+<img src="./screenshots/completed.png" alt="TaskFlow Completed Tasks" width="700">
