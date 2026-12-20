@@ -66,3 +66,15 @@ Open the URL Vite prints (normally `http://localhost:5173`).
 - backend/ - Express API and MongoDB models
 - frontend/ - React user interface
 - README.md - Project documentation
+- README.md - Project documentation
+
+## Screenshots
+
+### Home Page
+![TaskFlow Home Page](c:\Users\AKHIL\OneDrive\Pictures\Screenshots\Screenshot 2026-12-20 105822.png)
+
+### Tasks Dashboard
+![TaskFlow Tasks](c:\Users\AKHIL\OneDrive\Pictures\Screenshots\Screenshot 2026-12-20 105929.png)
+
+### Completed Tasks
+![Completed Tasks](c:\Users\AKHIL\OneDrive\Pictures\Screenshots\Screenshot 2026-12-20 105947.png)
