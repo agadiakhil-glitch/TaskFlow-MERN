@@ -67,16 +67,13 @@ Frontend URL: `http://localhost:5173`
 - `frontend/` - React user interface
 - `screenshots/` - Application screenshots
 - `README.md` - Project documentation
-📸 Project Screenshots
+## 📸 Project Screenshots
 
-1. Home Page
+### 1. Home Page
+![TaskFlow Home Page](screenshots/home.png)
 
-"TaskFlow Home Page" (./screenshots/home.png)
+### 2. Tasks Dashboard
+![TaskFlow Tasks Dashboard](screenshots/tasks.png)
 
-2. Tasks Dashboard
-
-"TaskFlow Tasks Dashboard" (./screenshots/tasks.png)
-
-3. Completed Tasks
-
-"TaskFlow Completed Tasks" (./screenshots/completed.png)
+### 3. Completed Tasks
+![TaskFlow Completed Tasks](screenshots/completed.png)
