@@ -71,12 +71,12 @@ Frontend URL: `http://localhost:5173`
 
 1. Home Page
 
-TaskFlow Home Page" (https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/home.png)
+"TaskFlow Home Page" (./screenshots/home.png)
 
 2. Tasks Dashboard
 
-TaskFlow Tasks Dashboard" (https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/tasks.png)
+"TaskFlow Tasks Dashboard" (./screenshots/tasks.png)
 
 3. Completed Tasks
 
-TaskFlow Completed Tasks" (https://raw.githubusercontent.com/agadiakhil-glitch/TaskFlow-MERN/main/screenshots/completed.png)
+"TaskFlow Completed Tasks" (./screenshots/completed.png)
